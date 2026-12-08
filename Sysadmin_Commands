@@ -1,0 +1,5 @@
+# TO Add new user 
+sudo useradd -m -s /bin/bash <user_name>
+sudo passwd <user_name> 
+
+sudo useradd -m -s /user/sbin/nologin <user_name>
