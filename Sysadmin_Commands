@@ -1,5 +1,18 @@
-# TO Add new user 
+# SSH
+ssh username@hostname
+
+# To Add new user 
 sudo useradd -m -s /bin/bash <user_name>
 sudo passwd <user_name> 
-
 sudo useradd -m -s /user/sbin/nologin <user_name>
+sudo useradd -m -e yyyy-mm-dd -s /sbin/nologin <user_name>
+
+# To Delete /Lock a user
+sudo passwd -d <user_name>
+sudo passwd -l <user_name>
+
+# To prevent permission for root login 
+sudo nano /etc/ssh/sshd_config # Set the PermissionRootLogin no
+sudo sshd -t # Testing the syntax was right
+sudo sysstemctl restart sshd
+
